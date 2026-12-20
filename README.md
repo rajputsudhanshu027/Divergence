@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Development Divergence Explorer: comparing development trajectories" width="100%">
-
-<br>
+# Development Divergence Explorer
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io)
