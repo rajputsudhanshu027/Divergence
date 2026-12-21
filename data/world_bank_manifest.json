@@ -34,18 +34,18 @@
     "JOR"
   ],
   "end_year": 2026,
-  "record_count": 10544,
+  "record_count": 10551,
   "record_counts_by_series": {
     "EG.CFT.ACCS.ZS": 800,
     "EG.ELC.ACCS.ZS": 974,
     "EN.GHG.CO2.PC.CE.AR5": 1760,
     "NY.GDP.PCAP.KD": 2003,
-    "SE.SEC.ENRR": 1250,
+    "SE.SEC.ENRR": 1257,
     "SI.POV.DDAY": 525,
     "SL.TLF.CACT.ZS": 1152,
     "SP.DYN.LE00.IN": 2080
   },
-  "retrieved_at": "2026-12-14T20:48:27+00:00",
+  "retrieved_at": "2026-12-21T11:44:48+00:00",
   "schema_version": 1,
   "series_codes": [
     "EG.CFT.ACCS.ZS",
@@ -57,8 +57,8 @@
     "SL.TLF.CACT.ZS",
     "SP.DYN.LE00.IN"
   ],
-  "sha256": "5de09c67152e220fd4f39a717966d23b5c5c56e7d1aa94b2dbb3c8cc1ee3f5de",
-  "snapshot_file": "world_bank_snapshot-5de09c67152e220fd4f39a717966d23b5c5c56e7d1aa94b2dbb3c8cc1ee3f5de.csv",
+  "sha256": "241b1c4134ea24a95b692d47276f4e792c74e8dbeaabab0f88729348b90b4923",
+  "snapshot_file": "world_bank_snapshot-241b1c4134ea24a95b692d47276f4e792c74e8dbeaabab0f88729348b90b4923.csv",
   "source": "World Bank Indicators API",
   "source_url": "https://api.worldbank.org/v2",
   "start_year": 1960
