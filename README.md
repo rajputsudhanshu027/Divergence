@@ -44,7 +44,7 @@ flowchart LR
     F --> H[CSV export]
 ```
 
-## 🚀 Quick start
+## Quick start
 
 Requires Python 3.10+.
 
