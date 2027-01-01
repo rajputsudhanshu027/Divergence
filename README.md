@@ -46,7 +46,7 @@ flowchart LR
 
 ## Quick start
 
-Requires Python 3.10+.
+Requires Python 3.10+
 
 ```bash
 git clone <your-repo-url>
